@@ -1,18 +1,10 @@
-# A-LARM --- Aditya-L1 Space-Weather Intelligence & Early-Warning Pipeline
+# 🛰️ A-LARM — Aditya-L1 Space-Weather Intelligence & Early-Warning Pipeline
 
-> **From L1 space-weather telemetry to actionable early warnings.**
+> 🚨 **From L1 space-weather telemetry to actionable early warnings.**
 
-A-LARM is an end-to-end space-weather monitoring and early-warning
-system built around **Aditya-L1 observations**. The project takes
-scientific telemetry from the **PRADAN/ISSDC data ecosystem**, processes
-the native **CDF (Common Data Format)** products from the SWIS/ASPEX
-instrument pipeline, extracts physically meaningful plasma and flux
-features, identifies anomalous disturbance episodes, converts them into
-structured event information, and exposes the resulting intelligence
-through a backend API for the Mission Control and Analytics interfaces.
+**A-LARM** is an end-to-end space-weather monitoring and early-warning system built around **Aditya-L1 observations**. The project takes scientific telemetry from the **PRADAN/ISSDC data ecosystem**, processes the native **CDF (Common Data Format)** products from the SWIS/ASPEX instrument pipeline, extracts physically meaningful plasma and flux features, identifies anomalous disturbance episodes, converts them into structured event information, and exposes the resulting intelligence through a highly-performant backend API for the Mission Control and Analytics interfaces.
 
-The central idea is to bridge the gap between **raw scientific
-observations** and **operator-facing decisions**:
+The central idea is to bridge the gap between **raw scientific observations** and **operator-facing decisions**:
 
 ``` text
 Aditya-L1 / PRADAN
@@ -61,9 +53,9 @@ Backend API
 
 ------------------------------------------------------------------------
 
-## 1. Project Highlights
+## 🌟 1. Project Highlights
 
-### 1.1 Real Aditya-L1 data acquisition
+### 📡 1.1 Real Aditya-L1 Data Acquisition
 
 The project is not limited to simulated telemetry. Real SWIS Level-2
 files were obtained through the **PRADAN/ISSDC download workflow**.
@@ -99,9 +91,9 @@ and was used only for the data acquisition stage.
 
 ------------------------------------------------------------------------
 
-## 2. Scientific Data Source
+## 🔬 2. Scientific Data Source
 
-### Aditya-L1 → SWIS / ASPEX
+### 🛰️ Aditya-L1 → SWIS / ASPEX
 
 The primary scientific data used by A-LARM comes from the **SWIS
 instrument of ASPEX onboard Aditya-L1**.
@@ -130,7 +122,7 @@ original synthetic telemetry schema.
 
 ------------------------------------------------------------------------
 
-# 3. Raw CDF → Scientific Variables
+# 🧬 3. Raw CDF → Scientific Variables
 
 The first important processing stage is understanding the structure of
 the CDF rather than treating the file as a generic table.
@@ -173,7 +165,7 @@ product.
 
 ------------------------------------------------------------------------
 
-# 4. Energy-Resolved SWIS Flux Data
+# ⚡ 4. Energy-Resolved SWIS Flux Data
 
 A major strength of the dataset is that the pipeline also exposes
 energy-resolved measurements.
@@ -224,7 +216,7 @@ visualizations for the Analytics interface.
 
 ------------------------------------------------------------------------
 
-# 5. Sector-Level Measurements
+# 🧭 5. Sector-Level Measurements
 
 The SWIS/THA products also expose sector-specific flux measurements.
 
@@ -259,7 +251,7 @@ instead of reducing the entire observation to a single scalar.
 
 ------------------------------------------------------------------------
 
-# 6. Spacecraft Context
+# 🚀 6. Spacecraft Context
 
 The data products also provide spacecraft position in GSE coordinates:
 
@@ -291,7 +283,7 @@ but also:
 
 ------------------------------------------------------------------------
 
-# 7. Time Handling
+# ⏱️ 7. Time Handling
 
 The CDF products use CDF Epoch timestamps.
 
@@ -334,7 +326,7 @@ Time normalization is essential for:
 
 ------------------------------------------------------------------------
 
-# 8. Data Cleaning & Preparation
+# 🧹 8. Data Cleaning & Preparation
 
 Before anomaly detection, the raw scientific variables must be converted
 into analysis-ready arrays.
@@ -376,7 +368,7 @@ Raw CDF
 
 ------------------------------------------------------------------------
 
-# 9. Feature Engineering
+# ⚙️ 9. Feature Engineering
 
 A-LARM uses adaptive features rather than relying exclusively on fixed
 global thresholds.
@@ -416,12 +408,12 @@ A rapid transition can itself be a meaningful signal.
 
 ------------------------------------------------------------------------
 
-# 10. Multivariate Anomaly Detection
+# 🎯 10. Multivariate Anomaly Detection
 
 The original A-LARM detection architecture combines two complementary
 approaches.
 
-## 10.1 Statistical SDI
+## 📊 10.1 Statistical SDI
 
 The statistical component is:
 
@@ -451,7 +443,7 @@ parameters and converts the combined anomaly into a 0--100 score.
 
 ------------------------------------------------------------------------
 
-## 10.2 Isolation Forest
+## 🌲 10.2 Isolation Forest
 
 The second component is an unsupervised machine-learning detector.
 
@@ -485,7 +477,7 @@ ML anomaly score
 
 ------------------------------------------------------------------------
 
-# 11. Explainability
+# 💡 11. Explainability
 
 A critical design decision is that A-LARM does not stop at:
 
@@ -521,7 +513,7 @@ This is one of the core differentiators of the architecture.
 
 ------------------------------------------------------------------------
 
-# 12. Final SDI
+# 🏁 12. Final SDI
 
 The final Space-weather Disturbance Index (SDI) combines:
 
@@ -561,7 +553,7 @@ thresholds.
 
 ------------------------------------------------------------------------
 
-# 13. Candidate Event Detection
+# 🔍 13. Candidate Event Detection
 
 The pipeline does not treat every anomalous observation as a separate
 event.
@@ -603,7 +595,7 @@ This transforms a stream of numbers into a meaningful event object.
 
 ------------------------------------------------------------------------
 
-# 14. Event Characterization
+# 📝 14. Event Characterization
 
 Once a candidate event is detected, the system should enrich it with
 physical evidence.
@@ -645,7 +637,7 @@ coherent explanation.
 
 ------------------------------------------------------------------------
 
-# 15. Event JSON --- The Integration Boundary
+# 🔗 15. Event JSON --- The Integration Boundary
 
 After processing, the scientific pipeline should produce a structured
 event representation.
@@ -712,7 +704,7 @@ integration.
 
 ------------------------------------------------------------------------
 
-# 16. Backend Architecture & Tech Stack
+# 🏗️ 16. Backend Architecture & Tech Stack
 
 The backend is intentionally separated from the scientific processing pipeline.
 
@@ -757,7 +749,7 @@ The architecture flows as follows:
 
 ------------------------------------------------------------------------
 
-# 17. Backend API Contract
+# 📜 17. Backend API Contract
 
 The current backend architecture exposes comprehensive endpoints tailored for operational visualization and alerts.
 
@@ -780,7 +772,7 @@ Provides a basic liveness probe returning UTC timestamps and service status.
 
 ------------------------------------------------------------------------
 
-# 18. Backend Responsibility
+# 🛡️ 18. Backend Responsibility
 
 The backend acts as the intelligent routing and storage layer. It is responsible for:
 
@@ -793,7 +785,7 @@ The frontend therefore does **not** need to understand CDF files or execute LLM 
 
 ------------------------------------------------------------------------
 
-# 19. Frontend Integration
+# 💻 19. Frontend Integration
 
 The frontend is divided into two primary operational views.
 
@@ -846,7 +838,7 @@ behind the alert.
 
 ------------------------------------------------------------------------
 
-# 20. Historical Event Replay
+# ⏪ 20. Historical Event Replay
 
 The replay system is one of the main demonstration features.
 
@@ -889,7 +881,7 @@ The replay API provides the sequence while the frontend controls:
 
 ------------------------------------------------------------------------
 
-# 21. Current Data Pipeline vs Synthetic Fallback
+# 🔄 21. Current Data Pipeline vs Synthetic Fallback
 
 The original A-LARM backend was designed with a synthetic-data fallback
 so that development could continue before real Aditya-L1 data was
@@ -929,7 +921,7 @@ final event schema.
 
 ------------------------------------------------------------------------
 
-# 22. Real Data Integration Status
+# 📈 22. Real Data Integration Status
 
 Current data-side progress:
 
@@ -957,7 +949,7 @@ completed.
 
 ------------------------------------------------------------------------
 
-# 23. Repository Structure
+# 📁 23. Repository Structure
 
 A recommended project structure is:
 
@@ -1015,7 +1007,7 @@ and frontend.
 
 ------------------------------------------------------------------------
 
-# 24. End-to-End Data Lineage
+# 🔗 24. End-to-End Data Lineage
 
 A-LARM is designed so that every dashboard alert can be traced back
 through the pipeline.
@@ -1052,7 +1044,7 @@ This data lineage is important for scientific credibility and debugging.
 
 ------------------------------------------------------------------------
 
-# 25. Why This Architecture Matters
+# 🏛️ 25. Why This Architecture Matters
 
 A-LARM is not simply:
 
@@ -1108,7 +1100,7 @@ What should an operator see and act on?
 
 ------------------------------------------------------------------------
 
-# 26. Core Technical Contributions
+# 💎 26. Core Technical Contributions
 
 The main contributions of the project are:
 
@@ -1168,7 +1160,7 @@ Inspect → Validate → Characterize
 
 ------------------------------------------------------------------------
 
-# 27. Scientific Transparency
+# 🔬 27. Scientific Transparency
 
 The project distinguishes between:
 
@@ -1190,7 +1182,7 @@ explicitly labelled as such.
 
 ------------------------------------------------------------------------
 
-# 28. Reproducibility
+# 🔁 28. Reproducibility
 
 A reproducible run should follow:
 
@@ -1250,7 +1242,7 @@ can be used to inspect the API contract.
 
 ------------------------------------------------------------------------
 
-# 29. Data Security
+# 🔒 29. Data Security
 
 Never commit:
 
@@ -1286,7 +1278,7 @@ __pycache__/
 
 ------------------------------------------------------------------------
 
-# 30. Development Philosophy
+# 🧠 30. Development Philosophy
 
 The project follows an important architectural principle:
 
@@ -1326,7 +1318,7 @@ stable.
 
 ------------------------------------------------------------------------
 
-# 31. Final System
+# 🏆 31. Final System
 
 The final A-LARM system can be summarized as:
 
@@ -1384,7 +1376,7 @@ The final A-LARM system can be summarized as:
 
 ------------------------------------------------------------------------
 
-# 32. One-Line Project Summary
+# 📌 32. One-Line Project Summary
 
 > **A-LARM transforms Aditya-L1 SWIS space-weather observations into
 > explainable disturbance intelligence through a complete CDF → feature
@@ -1392,7 +1384,7 @@ The final A-LARM system can be summarized as:
 
 ------------------------------------------------------------------------
 
-## Status
+## 📊 Status
 
 **Project stage:** Real-data integration + scientific pipeline
 development
