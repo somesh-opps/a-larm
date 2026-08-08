@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState, useRef } from 'react'
+import { useEffect, useState, useRef, useCallback } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { ArrowRight, BarChart3, BrainCircuit, ShieldCheck, Satellite, Globe2, Radio, ChevronDown, Zap, Navigation } from 'lucide-react'
@@ -433,9 +433,9 @@ export default function Home() {
     setIsInitializing(true)
   }
 
-  const handleInitializationComplete = () => {
-    router.push('/mission-control')
-  }
+  const handleInitializationComplete = useCallback(() => {
+    router.replace('/mission-control')
+  }, [router])
 
   return (
     <Shell>

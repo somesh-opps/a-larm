@@ -1,3 +1,4 @@
+import asyncio
 import os
 import logging
 from contextlib import asynccontextmanager
@@ -26,6 +27,11 @@ try:
     from backend.db import db_manager
 except ImportError:
     from db import db_manager
+
+try:
+    from backend.services import feeder
+except ImportError:
+    from services import feeder
 
 
 # ---------------------------------------------------------------------------
@@ -66,7 +72,19 @@ async def lifespan(app: FastAPI):
     await db["telemetry"].create_index("timestamp", name="idx_telemetry_timestamp")
     logger.info("Ensured index 'idx_telemetry_timestamp' on telemetry.timestamp")
 
+    # Start the background feeder — reads solar_events.json in a loop
+    feeder_task = asyncio.create_task(feeder.run(), name="solar-feeder")
+    logger.info("Solar feeder task started (solar_events.json → MongoDB loop)")
+
     yield  # application runs here
+
+    # Gracefully cancel the feeder on shutdown
+    feeder_task.cancel()
+    try:
+        await feeder_task
+    except asyncio.CancelledError:
+        pass
+    logger.info("Solar feeder task stopped.")
 
     logger.info("Closing MongoDB Atlas connection …")
     client.close()

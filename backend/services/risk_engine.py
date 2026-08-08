@@ -1,4 +1,14 @@
+import json
+import logging
 from typing import List, Dict, Optional
+from groq import Groq, RateLimitError
+
+try:
+    from backend.services.intelligence import _next_key, _key_pool
+except ImportError:
+    from services.intelligence import _next_key, _key_pool
+
+logger = logging.getLogger(__name__)
 try:
     from backend.models import (
         InfraRiskZone, IndianRegion, InfraType, RiskCategory,
@@ -131,9 +141,11 @@ class RiskEngine:
 # Infrastructure-domain impact mapping
 # ---------------------------------------------------------------------------
 
-def map_infrastructure_risk(event: dict) -> dict:
+async def map_infrastructure_risk(event: dict) -> dict:
     """
-    Map an event containing an SDI score and components to per-domain risk levels.
+    Map an event containing an SDI score and components to per-domain risk levels using Groq LLM.
+    Returns a dictionary with keys: gnss_gps, hf_radio, power_grid, satellite_ops.
+    Each key contains a 'level' (LOW, MODERATE, HIGH, EXTREME) and 'detail'.
     """
     sdi_score = event.get("sdi_score", 0)
     components = event.get("components") or {}
@@ -149,69 +161,99 @@ def map_infrastructure_risk(event: dict) -> dict:
     solar_wind = components.get("solar_wind") or {}
     sw_speed = (solar_wind.get("speed") or {}).get("value") or 0
 
+    system_prompt = (
+        "You are an infrastructure risk assessment AI for Indian space and ground systems. "
+        "Evaluate the risk for four domains: gnss_gps, hf_radio, power_grid, satellite_ops. "
+        "Output ONLY a valid JSON object with those four keys. "
+        "Each key must have a 'level' (LOW, MODERATE, HIGH, EXTREME) and a 'detail' (string, max 20 words). "
+        "Mention specific Indian infrastructure like NAVIC, POSOCO, IndiGo polar routes, or RISAT/Cartosat."
+    )
+
+    user_prompt = f"""
+Space weather parameters:
+- SDI Score: {sdi_score}
+- Kp Index: {kp}
+- Ap Index: {ap}
+- Geomagnetic Activity: {activity_level}
+- Magnetic Field Bz: {bz_value} nT
+- Solar Wind Speed: {sw_speed} km/s
+
+Provide the risk assessment JSON.
+"""
+
+    tried: set[str] = set()
+    model = "llama-3.3-70b-versatile"
+
+    try:
+        while True:
+            key = _next_key(exclude=tried)
+            if key is None:
+                logger.warning("risk_engine: all Groq API keys exhausted — using fallback")
+                break
+
+            tried.add(key)
+            
+            try:
+                client = Groq(api_key=key)
+                completion = client.chat.completions.create(
+                    model=model,
+                    messages=[
+                        {"role": "system", "content": system_prompt},
+                        {"role": "user",   "content": user_prompt},
+                    ],
+                    response_format={"type": "json_object"},
+                    max_tokens=300,
+                )
+                response_text = completion.choices[0].message.content.strip()
+                result = json.loads(response_text)
+                
+                # Ensure all keys are present
+                for k in ["gnss_gps", "hf_radio", "power_grid", "satellite_ops"]:
+                    if k not in result:
+                        result[k] = {"level": "LOW", "detail": "Normal operations"}
+                
+                logger.info("risk_engine: infrastructure risk generated via Groq API")
+                return result
+
+            except RateLimitError:
+                logger.warning("risk_engine: rate limit hit — rotating to next key")
+                continue
+
+            except json.JSONDecodeError:
+                logger.warning("risk_engine: invalid JSON from model, falling back")
+                break
+
+    except Exception as exc:
+        logger.error("risk_engine: unexpected error — %s", exc)
+
+    # ── Static fallback (Rule-based) ──────────────────────────────────────────
     if kp >= 5 or abs(bz_value) > 10:
-        gnss_gps = {
-            "level": "HIGH",
-            "detail": "GPS accuracy degraded 5–20m; NAVIC signal integrity reduced; precision agriculture drones in Punjab and UP affected"
-        }
+        gnss_gps = {"level": "HIGH", "detail": "GPS accuracy degraded 5–20m; NAVIC signal integrity reduced"}
     elif kp >= 3:
-        gnss_gps = {
-            "level": "MODERATE",
-            "detail": "Minor GPS drift possible; monitor NAVIC-dependent applications"
-        }
+        gnss_gps = {"level": "MODERATE", "detail": "Minor GPS drift possible; monitor NAVIC applications"}
     else:
-        gnss_gps = {
-            "level": "LOW",
-            "detail": "Normal GPS and NAVIC operations"
-        }
+        gnss_gps = {"level": "LOW", "detail": "Normal GPS and NAVIC operations"}
 
     if kp >= 7:
-        hf_radio = {
-            "level": "HIGH",
-            "detail": "HF radio blackout on IndiGo/Air India polar routes; Delhi–Europe corridor severely affected"
-        }
+        hf_radio = {"level": "HIGH", "detail": "HF radio blackout on IndiGo/Air India polar routes"}
     elif kp >= 5:
-        hf_radio = {
-            "level": "MODERATE",
-            "detail": "HF comms degraded on polar routes; expect partial blackouts"
-        }
+        hf_radio = {"level": "MODERATE", "detail": "HF comms degraded on polar routes"}
     else:
-        hf_radio = {
-            "level": "LOW",
-            "detail": "Normal HF radio conditions"
-        }
+        hf_radio = {"level": "LOW", "detail": "Normal HF radio conditions"}
 
     if ap >= 100 or activity_level == "STRONG_STORM":
-        power_grid = {
-            "level": "HIGH",
-            "detail": "GIC elevated — Northern Regional Grid operators prepare transformer protection; notify POSOCO immediately"
-        }
+        power_grid = {"level": "HIGH", "detail": "GIC elevated — Northern Grid operators notify POSOCO"}
     elif ap >= 50:
-        power_grid = {
-            "level": "MODERATE",
-            "detail": "GIC watch active; northern grid operators monitor"
-        }
+        power_grid = {"level": "MODERATE", "detail": "GIC watch active; northern grid operators monitor"}
     else:
-        power_grid = {
-            "level": "LOW",
-            "detail": "Normal grid conditions"
-        }
+        power_grid = {"level": "LOW", "detail": "Normal grid conditions"}
 
     if sw_speed >= 600 or sdi_score >= 70:
-        satellite_ops = {
-            "level": "HIGH",
-            "detail": "Elevated atmospheric drag and surface charging for RISAT-2B and Cartosat series; LEO satellites at risk"
-        }
+        satellite_ops = {"level": "HIGH", "detail": "Elevated drag for RISAT-2B and Cartosat series"}
     elif sw_speed >= 450:
-        satellite_ops = {
-            "level": "MODERATE",
-            "detail": "Moderate drag enhancement; monitor LEO satellite telemetry"
-        }
+        satellite_ops = {"level": "MODERATE", "detail": "Moderate drag enhancement; monitor LEO telemetry"}
     else:
-        satellite_ops = {
-            "level": "LOW",
-            "detail": "Normal satellite operations"
-        }
+        satellite_ops = {"level": "LOW", "detail": "Normal satellite operations"}
 
     return {
         "gnss_gps":      gnss_gps,
@@ -219,3 +261,4 @@ def map_infrastructure_risk(event: dict) -> dict:
         "power_grid":    power_grid,
         "satellite_ops": satellite_ops,
     }
+

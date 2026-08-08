@@ -83,7 +83,7 @@ export function SdiHistoryChart({ data = [], onPointClick, activeIndex }: SdiHis
       <LineChart 
         data={data} 
         margin={{ top: 15, right: 8, left: -16, bottom: 0 }}
-        onClick={(state) => {
+        onClick={(state: any) => {
           if (onPointClick && state && state.activePayload && state.activePayload.length) {
             const clickedPoint = state.activePayload[0].payload
             if (clickedPoint && clickedPoint.episode_id) {
