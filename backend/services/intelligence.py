@@ -17,7 +17,7 @@ the static fallback string — the dashboard must never crash.
 
 import logging
 import os
-from datetime import datetime
+from datetime import datetime, timezone
 from threading import Lock
 
 from groq import Groq, RateLimitError
@@ -101,6 +101,13 @@ async def generate_intelligence_briefing(event: dict) -> dict:
     """
     alert_level = event.get("alert_level", "UNKNOWN")
     sdi_score   = event.get("sdi_score", 0)
+
+    if sdi_score < 30:
+        return {
+            "briefing": f"Normal space weather conditions. SDI score is {sdi_score:.1f}. No immediate threat to Indian critical infrastructure.",
+            "model": "rule-based",
+            "generated_at": datetime.now(timezone.utc).isoformat()
+        }
 
     components = event.get('components') or {}
     solar_wind = components.get('solar_wind') or {}

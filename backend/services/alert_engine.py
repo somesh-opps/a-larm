@@ -166,3 +166,21 @@ def get_alert_color(level: str) -> str:
         raise ValueError(
             f"Unknown alert level {level!r}. Valid levels are: {valid}"
         )
+
+def get_alert_status(event: dict) -> dict:
+    sdi = event.get("sdi_score", 0.0)
+    level = classify_alert(sdi)
+    color = get_alert_color(level)
+    return {"text": level, "color": color, "pulse": level != "NORMAL"}
+
+def get_telemetry_status(event: dict) -> dict:
+    sw = event.get("components", {}).get("solar_wind", {})
+    speed = sw.get("speed", {}).get("value")
+    if speed is not None:
+        return {"text": "LIVE DATA", "color": "#2ECC71", "pulse": False}
+    return {"text": "DEMO DATA", "color": "#FFFFFF", "pulse": False}
+
+def get_data_source_status(event: dict) -> dict:
+    sources = event.get("data_sources", [])
+    text = sources[0] if sources else "ADITYA-L1 SWIS"
+    return {"text": text, "color": "#808080", "pulse": False}

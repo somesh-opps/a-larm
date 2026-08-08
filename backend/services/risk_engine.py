@@ -148,6 +148,14 @@ async def map_infrastructure_risk(event: dict) -> dict:
     Each key contains a 'level' (LOW, MODERATE, HIGH, EXTREME) and 'detail'.
     """
     sdi_score = event.get("sdi_score", 0)
+    if sdi_score < 30:
+        return {
+            "gnss_gps": {"level": "LOW", "detail": "Normal GNSS/GPS operations"},
+            "hf_radio": {"level": "LOW", "detail": "Normal HF radio communications"},
+            "power_grid": {"level": "LOW", "detail": "Normal power grid operations"},
+            "satellite_ops": {"level": "LOW", "detail": "Normal satellite operations"}
+        }
+
     components = event.get("components") or {}
     
     geomagnetic = components.get("geomagnetic") or {}
@@ -262,3 +270,14 @@ Provide the risk assessment JSON.
         "satellite_ops": satellite_ops,
     }
 
+def get_current_event_status(event: dict) -> dict:
+    components = event.get("components") or {}
+    geomagnetic = components.get("geomagnetic") or {}
+    kp = geomagnetic.get("kp") or 0
+    sdi_score = event.get("sdi_score", 0)
+
+    if kp >= 7 or sdi_score >= 80:
+        return {"text": "GEOMAGNETIC STORM ACTIVE", "color": "#E74C3C", "pulse": True}
+    elif kp >= 5 or sdi_score >= 50:
+        return {"text": "CANDIDATE EVENT ACTIVE", "color": "#F39C12", "pulse": True}
+    return {"text": "NO ACTIVE EVENT", "color": "#2ECC71", "pulse": False}

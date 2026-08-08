@@ -147,8 +147,8 @@ try:
     from backend.services.intelligence import generate_intelligence_briefing
 except ImportError:
     from db import get_telemetry_collection
-    from services.alert_engine import classify_alert, get_alert_color
-    from services.risk_engine import map_infrastructure_risk
+    from services.alert_engine import classify_alert, get_alert_color, get_alert_status, get_telemetry_status, get_data_source_status
+    from services.risk_engine import map_infrastructure_risk, get_current_event_status
     from services.explainer import explain_alert
     from services.intelligence import generate_intelligence_briefing
 
@@ -158,7 +158,7 @@ intelligence_router = APIRouter(
 )
 
 
-def _enrich_event(doc: dict) -> dict:
+async def _enrich_event(doc: dict) -> dict:
     """
     Apply the same enrichment pipeline used by GET /api/telemetry/status:
     alert_level, alert_color, infrastructure_risks, why.
@@ -168,8 +168,14 @@ def _enrich_event(doc: dict) -> dict:
     components: dict = doc.get("components", {})
     doc["alert_level"]          = classify_alert(sdi_score)
     doc["alert_color"]          = get_alert_color(doc["alert_level"])
-    doc["infrastructure_risks"] = map_infrastructure_risk(doc)
-    doc["why"]                  = explain_alert(components)
+    doc["infrastructure_risks"] = await map_infrastructure_risk(doc)
+    doc["why"]                  = await explain_alert(doc)
+    doc["system_status"] = {
+        "current_event": get_current_event_status(doc),
+        "alert_level": get_alert_status(doc),
+        "swis_telemetry": get_telemetry_status(doc),
+        "data_sources": get_data_source_status(doc),
+    }
     return doc
 
 
@@ -205,7 +211,7 @@ async def get_intelligence_latest():
             return doc["intelligence"]
 
         # ── Fallback: live Groq call for documents ingested before this change ─
-        enriched = _enrich_event(doc)
+        enriched = await _enrich_event(doc)
         briefing = await generate_intelligence_briefing(enriched)
 
         # Persist retroactively so subsequent calls hit the fast path
@@ -245,7 +251,7 @@ async def get_intelligence_by_event(event_id: str):
                 detail=f"Event '{event_id}' not found.",
             )
 
-        enriched = _enrich_event(doc)
+        enriched = await _enrich_event(doc)
         briefing = await generate_intelligence_briefing(enriched)
         return briefing
 

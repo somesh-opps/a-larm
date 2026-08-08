@@ -9,8 +9,8 @@ try:
         SpaceWeatherEvent, SpaceWeatherEventRecord,
     )
     from backend.db import get_telemetry_collection, get_alerts_collection
-    from backend.services.alert_engine import AlertEngine, classify_alert, get_alert_color
-    from backend.services.risk_engine import map_infrastructure_risk
+    from backend.services.alert_engine import AlertEngine, classify_alert, get_alert_color, get_alert_status, get_telemetry_status, get_data_source_status
+    from backend.services.risk_engine import map_infrastructure_risk, get_current_event_status
     from backend.services.explainer import explain_alert
     from backend.services.intelligence import generate_intelligence_briefing
 except ImportError:
@@ -19,8 +19,8 @@ except ImportError:
         SpaceWeatherEvent, SpaceWeatherEventRecord,
     )
     from db import get_telemetry_collection, get_alerts_collection
-    from services.alert_engine import AlertEngine, classify_alert, get_alert_color
-    from services.risk_engine import map_infrastructure_risk
+    from services.alert_engine import AlertEngine, classify_alert, get_alert_color, get_alert_status, get_telemetry_status, get_data_source_status
+    from services.risk_engine import map_infrastructure_risk, get_current_event_status
     from services.explainer import explain_alert
     from services.intelligence import generate_intelligence_briefing
 
@@ -79,8 +79,14 @@ async def ingest_sdi_telemetry(data: SpaceWeatherEvent):
             "_id":                 str(stored["_id"]),
             "alert_level":         classify_alert(sdi_score),
             "alert_color":         get_alert_color(classify_alert(sdi_score)),
-            "infrastructure_risks": map_infrastructure_risk(stored),
-            "why":                 explain_alert(components),
+            "infrastructure_risks": await map_infrastructure_risk(stored),
+            "why":                 await explain_alert(stored),
+            "system_status": {
+                "current_event": get_current_event_status(stored),
+                "alert_level": get_alert_status(stored),
+                "swis_telemetry": get_telemetry_status(stored),
+                "data_sources": get_data_source_status(stored),
+            }
         }
         intelligence = await generate_intelligence_briefing(enriched_for_briefing)
         await collection.update_one(
@@ -212,8 +218,14 @@ async def get_latest_status() -> Dict[str, Any]:
             **doc,
             "alert_level":          alert_level,
             "alert_color":          get_alert_color(alert_level),
-            "infrastructure_risks": map_infrastructure_risk(doc),
-            "why":                  explain_alert(components),
+            "infrastructure_risks": await map_infrastructure_risk(doc),
+            "why":                  await explain_alert(doc),
+            "system_status": {
+                "current_event": get_current_event_status(doc),
+                "alert_level": get_alert_status(doc),
+                "swis_telemetry": get_telemetry_status(doc),
+                "data_sources": get_data_source_status(doc),
+            }
         }
 
     except HTTPException:

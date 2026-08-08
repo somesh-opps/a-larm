@@ -183,9 +183,9 @@ _EXPLANATION_TEMPLATES: Dict[str, str] = {
 }
 
 
-def explain_alert(event: dict) -> dict:
+async def explain_alert(event: dict) -> dict:
     """
-    Produce a rule-based explanation of the dominant SDI anomaly driver.
+    Produce an AI-based explanation of the dominant SDI anomaly driver and recommended actions.
     """
     components = event.get("components") or {}
     
@@ -226,30 +226,60 @@ def explain_alert(event: dict) -> dict:
     top_driver = contributions[0]["parameter"] if contributions else None
     
     drivers = event.get("drivers")
-    if drivers and isinstance(drivers, list) and len(drivers) > 0:
-        explanation = ", ".join(drivers)
-    else:
-        if top_driver == "solar_wind_speed":
-            val = candidates[top_driver]["value"]
-            z = candidates[top_driver]["z_score"]
-            explanation = f"Solar wind speed at {val} km/s — {z}σ above baseline"
-        elif top_driver == "solar_wind_density":
-            val = candidates[top_driver]["value"]
-            z = candidates[top_driver]["z_score"]
-            explanation = f"Proton density at {val} /cc — {z}σ above baseline"
-        elif top_driver == "geomagnetic_kp":
-            kpv = candidates[top_driver]["kp"]
-            act = candidates[top_driver]["activity_level"] or ""
-            explanation = f"Kp index at {kpv} indicates {act.replace('_', ' ').title()}"
-        elif top_driver == "alpha_proton_ratio":
-            val = candidates[top_driver]["value"]
-            explanation = f"Elevated He/H ratio of {val} suggests solar wind composition anomaly"
-        else:
-            explanation = "No valid component readings found."
+    explanation = "System operating within normal parameters." if event.get("sdi_score", 0) < 30 else "No valid component readings found."
+    recommended_actions = []
+
+    sdi_score = event.get("sdi_score", 0)
+    
+    # Call Groq API only if there's an actual anomaly to analyze
+    keys = groq_key_manager.keys
+    if keys and sdi_score >= 30:
+        system_prompt = (
+            "You are a space weather AI for A-LARM. "
+            "Explain the root cause of the alert in 1 concise sentence. "
+            "Also, list 2-3 actionable steps to be taken by the authority. "
+            "You MUST respond strictly in valid JSON format with keys: "
+            "'explanation' (string) and 'recommended_actions' (array of strings)."
+        )
+        user_prompt = f"Event Data: {json.dumps(candidates)}\nTop Driver: {top_driver}\nEvent Type: {event.get('event_type')}\nSeverity: {event.get('severity')}"
+        
+        for attempt in range(len(keys)):
+            current_key = groq_key_manager.get_current_key()
+            try:
+                import httpx
+                headers = {"Authorization": f"Bearer {current_key}", "Content-Type": "application/json"}
+                payload = {
+                    "model": "llama-3.3-70b-versatile",
+                    "messages": [
+                        {"role": "system", "content": system_prompt},
+                        {"role": "user", "content": user_prompt}
+                    ],
+                    "response_format": {"type": "json_object"},
+                    "temperature": 0.2
+                }
+
+                async with httpx.AsyncClient(timeout=15.0) as client:
+                    response = await client.post("https://api.groq.com/openai/v1/chat/completions", headers=headers, json=payload)
+                    
+                if response.status_code == 200:
+                    res_data = response.json()
+                    content = res_data["choices"][0]["message"]["content"]
+                    parsed = json.loads(content)
+                    explanation = parsed.get("explanation", explanation)
+                    recommended_actions = parsed.get("recommended_actions", recommended_actions)
+                    break
+                else:
+                    logger.warning(f"Groq API returned error status {response.status_code} with key index {groq_key_manager.current_index + 1}")
+                    groq_key_manager.rotate_key()
+
+            except Exception as e:
+                logger.error(f"Error calling Groq API with key index {groq_key_manager.current_index + 1}: {e}")
+                groq_key_manager.rotate_key()
 
     return {
         "top_driver": top_driver,
         "explanation": explanation,
+        "recommended_actions": recommended_actions,
         "drivers_list": drivers if isinstance(drivers, list) else [],
         "component_contributions": contributions,
         "geomagnetic_context": f"Kp={kp}, Ap={ap}, Activity={activity_level}"

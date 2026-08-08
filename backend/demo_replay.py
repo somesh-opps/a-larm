@@ -5,7 +5,7 @@ from datetime import datetime
 
 INGEST_URL = "http://localhost:8000/api/telemetry/ingest"
 DEMO_FILE = "solar_events.json"
-INTERVAL_SECONDS = 2
+INTERVAL_SECONDS = 5
 
 def run_demo():
     # Load the events

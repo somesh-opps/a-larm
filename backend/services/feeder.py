@@ -48,8 +48,8 @@ async def run() -> None:
     wrapping back to index 0 after the last event.
     """
     from db import get_telemetry_collection
-    from services.alert_engine import classify_alert, get_alert_color
-    from services.risk_engine import map_infrastructure_risk
+    from services.alert_engine import classify_alert, get_alert_color, get_alert_status, get_telemetry_status, get_data_source_status
+    from services.risk_engine import map_infrastructure_risk, get_current_event_status
     from services.explainer import explain_alert
     from services.intelligence import generate_intelligence_briefing
 
@@ -90,8 +90,8 @@ async def run() -> None:
 
             alert_level = classify_alert(sdi_score)
             alert_color = get_alert_color(alert_level)
-            infrastructure_risks = map_infrastructure_risk(doc)
-            why = explain_alert(doc)
+            infrastructure_risks = await map_infrastructure_risk(doc)
+            why = await explain_alert(doc)
 
             enriched = {
                 **doc,
@@ -108,6 +108,12 @@ async def run() -> None:
             doc["infrastructure_risks"] = infrastructure_risks
             doc["why"] = why
             doc["intelligence"] = intelligence
+            doc["system_status"] = {
+                "current_event": get_current_event_status(doc),
+                "alert_level": get_alert_status(doc),
+                "swis_telemetry": get_telemetry_status(doc),
+                "data_sources": get_data_source_status(doc),
+            }
 
             await collection.insert_one(doc)
 

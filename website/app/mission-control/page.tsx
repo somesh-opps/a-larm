@@ -194,7 +194,8 @@ export default function MissionControl() {
             setWhyData({
               explanation: w.explanation || '',
               top_driver: w.top_driver || null,
-              component_contributions: normContribs
+              component_contributions: normContribs,
+              recommended_actions: w.recommended_actions || []
             })
           }
 
@@ -476,40 +477,53 @@ export default function MissionControl() {
         </div>
 
         {/* SYSTEM STATUS BAR */}
-        <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 border border-border/60 bg-card/25 p-4 rounded-lg font-mono text-xs sm:text-xs uppercase tracking-wider select-none shadow-[0_0_12px_rgba(0,0,0,0.3)]">
+        {(() => {
+          const sysStat = episodeData?.system_status
+          const currEvent = sysStat?.current_event || { text: alertLevel !== 'NORMAL' ? 'CANDIDATE EVENT ACTIVE' : 'NO ACTIVE EVENT', color: alertLevel !== 'NORMAL' ? '#F59E0B' : 'var(--primary)', pulse: alertLevel !== 'NORMAL' }
+          const alertLvl = sysStat?.alert_level || { text: alertLevel, color: resolvedAlertColor, pulse: alertLevel !== 'NORMAL' }
+          const swisTel = sysStat?.swis_telemetry || { text: isSwisLive ? 'LIVE DATA' : 'DEMO DATA', color: isSwisLive ? '#2ECC71' : '#FFFFFF', pulse: false }
+          const dataSrc = sysStat?.data_sources || { text: dataSources.length > 0 ? dataSources[0] : 'ADITYA-L1 SWIS', color: '#2ECC71', pulse: false }
+          return (
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 border border-border/60 bg-card/25 p-4 rounded-lg font-mono text-xs sm:text-xs uppercase tracking-wider select-none shadow-[0_0_12px_rgba(0,0,0,0.3)]">
           <div className="flex items-center gap-2 border-b sm:border-b-0 sm:border-r border-border/40 pb-2 sm:pb-0 pr-2">
-            <span className={`size-2 rounded-full ${alertLevel !== 'NORMAL' ? 'bg-amber-400 animate-pulse shadow-[0_0_8px_#f59e0b]' : 'bg-primary'}`} />
+            <span className={`size-2 rounded-full ${currEvent.pulse ? 'animate-pulse' : ''}`} style={{ backgroundColor: currEvent.color, boxShadow: currEvent.pulse ? `0 0 8px ${currEvent.color}` : 'none' }} />
             <div className="flex flex-col">
               <span className="text-muted-foreground text-xs">CURRENT EVENT</span>
-              <span className={`font-bold ${alertLevel !== 'NORMAL' ? 'text-amber-300' : 'text-primary'}`}>
-                {alertLevel !== 'NORMAL' ? 'CANDIDATE EVENT ACTIVE' : 'NO ACTIVE EVENT'}
+              <span className="font-bold" style={{ color: currEvent.color }}>
+                {currEvent.text}
               </span>
             </div>
           </div>
           <div className="flex items-center gap-2 border-b sm:border-b-0 md:border-r border-border/40 pb-2 sm:pb-0 pr-2 sm:pl-2">
-            <span className={`size-2 rounded-full ${alertLevel === 'CRITICAL' ? 'bg-rose-500 animate-pulse shadow-[0_0_8px_#f43f5e]' : alertLevel === 'NORMAL' ? 'bg-primary' : 'bg-amber-400 animate-pulse shadow-[0_0_8px_#f59e0b]'}`} />
+            <span className={`size-2 rounded-full ${alertLvl.pulse ? 'animate-pulse' : ''}`} style={{ backgroundColor: alertLvl.color, boxShadow: alertLvl.pulse ? `0 0 8px ${alertLvl.color}` : 'none' }} />
             <div className="flex flex-col">
               <span className="text-muted-foreground text-xs">ALERT LEVEL</span>
-              <span className="text-foreground font-bold">{alertLevel}</span>
+              <span className="font-bold" style={{ color: alertLvl.color }}>
+                {alertLvl.text}
+              </span>
             </div>
           </div>
           <div className="flex items-center gap-2 border-b sm:border-b-0 md:border-r border-border/40 pb-2 sm:pb-0 pr-2 sm:pl-2">
-            <span className="size-2 rounded-full bg-primary" />
+            <span className={`size-2 rounded-full ${swisTel.pulse ? 'animate-pulse' : ''}`} style={{ backgroundColor: swisTel.color, boxShadow: swisTel.pulse ? `0 0 8px ${swisTel.color}` : 'none' }} />
             <div className="flex flex-col">
               <span className="text-muted-foreground text-xs">SWIS TELEMETRY</span>
-              <span className="text-primary font-bold">{isSwisLive ? 'LIVE DATA' : 'DEMO DATA'}</span>
+              <span className="font-bold" style={{ color: swisTel.color }}>
+                {swisTel.text}
+              </span>
             </div>
           </div>
           <div className="flex items-center gap-2 sm:pl-2">
-            <span className="size-2 rounded-full bg-primary animate-pulse" />
+            <span className={`size-2 rounded-full ${dataSrc.pulse ? 'animate-pulse' : ''}`} style={{ backgroundColor: dataSrc.color, boxShadow: dataSrc.pulse ? `0 0 8px ${dataSrc.color}` : 'none' }} />
             <div className="flex flex-col">
               <span className="text-muted-foreground text-xs">DATA SOURCES</span>
-              <span className="text-primary font-bold truncate">
-                {dataSources.length > 0 ? dataSources[0] : 'ADITYA-L1 SWIS'}
+              <span className="font-bold truncate" style={{ color: dataSrc.color }}>
+                {dataSrc.text}
               </span>
             </div>
           </div>
         </div>
+          )
+        })()}
 
         {/* SOLAR OBSERVATORY VISUAL */}
         <div className="mt-10 flex flex-col md:flex-row gap-6 md:gap-4 items-center md:items-start justify-center text-muted-foreground select-none relative">
@@ -788,6 +802,20 @@ export default function MissionControl() {
                       &ldquo;{whyData.explanation}&rdquo;
                     </motion.p>
                   </div>
+
+                  {whyData.recommended_actions && whyData.recommended_actions.length > 0 && (
+                    <div className="border-l border-amber-400/40 pl-3">
+                      <div className="font-mono text-xs text-muted-foreground uppercase tracking-wider mb-2">Recommended Actions</div>
+                      <ul className="space-y-2">
+                        {whyData.recommended_actions.map((action: string, i: number) => (
+                          <motion.li key={i} animate={{ opacity: [0.7, 1] }} className="text-sm text-amber-300/90 font-mono flex items-start gap-2 leading-tight select-none">
+                            <span className="shrink-0 mt-1 size-1.5 rounded-full bg-amber-400/80" />
+                            {action}
+                          </motion.li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
 
                   {/* Drivers list from backend */}
                   {drivers.length > 0 && (
