@@ -1,0 +1,6497 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-08-08T07:33:43.233Z",
+  "total_events": 101,
+  "events": [
+    {
+      "event_id": "SW-2026-07-03-001",
+      "timestamp": "2026-07-03T19:06:28.335Z",
+      "start_time": "2026-07-03T19:06:28.335Z",
+      "end_time": "2026-07-03T19:51:48.357Z",
+      "sdi_score": 70.099,
+      "confidence": 1.0,
+      "severity": "HIGH",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.061589,
+          "z_score": 3.503326
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -9.72399,
+          "z_score": -1.674393
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.139031,
+          "anomaly_points": 167
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 45.3337,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Significant alpha/proton composition change",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-001",
+      "timestamp": "2026-08-02T15:03:51.121Z",
+      "start_time": "2026-08-02T15:03:51.121Z",
+      "end_time": "2026-08-02T15:14:26.127Z",
+      "sdi_score": 61.4411,
+      "confidence": 1.0,
+      "severity": "HIGH",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.063909,
+          "z_score": 3.689835
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -19.926798,
+          "z_score": -4.65535
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.041289,
+          "anomaly_points": 11
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 10.583433,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-03-002",
+      "timestamp": "2026-07-03T20:12:28.368Z",
+      "start_time": "2026-07-03T20:12:28.368Z",
+      "end_time": "2026-07-03T21:27:28.404Z",
+      "sdi_score": 59.2085,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.00779,
+          "z_score": -0.822773
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -14.737238,
+          "z_score": -3.139115
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.128403,
+          "anomaly_points": 124
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 75.0006,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-04-001",
+      "timestamp": "2026-07-04T03:30:18.580Z",
+      "start_time": "2026-07-04T03:30:18.580Z",
+      "end_time": "2026-07-04T04:46:13.617Z",
+      "sdi_score": 58.5424,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.02506,
+          "z_score": 0.565964
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -18.383699,
+          "z_score": -4.204503
+        },
+        "geomagnetic": {
+          "kp": 7.333,
+          "ap": 154.0,
+          "kp_z_score": null,
+          "activity_level": "STRONG STORM"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.080693,
+          "anomaly_points": 112
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 75.917283,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 7.333,
+        "peak_ap": 154.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Strong southward magnetic-field disturbance",
+        "Strong geomagnetic activity",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-002",
+      "timestamp": "2026-08-02T11:18:36.001Z",
+      "start_time": "2026-08-02T11:18:36.001Z",
+      "end_time": "2026-08-02T11:23:46.004Z",
+      "sdi_score": 58.2385,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.164385,
+          "z_score": 11.769267
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -15.05407,
+          "z_score": -3.231684
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.085078,
+          "anomaly_points": 38
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 5.166717,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Significant alpha/proton composition change",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-05-001",
+      "timestamp": "2026-07-05T02:02:14.261Z",
+      "start_time": "2026-07-05T02:02:14.261Z",
+      "end_time": "2026-07-05T02:02:14.261Z",
+      "sdi_score": 52.6445,
+      "confidence": 0.5,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.333,
+          "ap": 18.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.101618,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.333,
+        "peak_ap": 18.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-003",
+      "timestamp": "2026-08-02T17:27:01.196Z",
+      "start_time": "2026-08-02T17:27:01.196Z",
+      "end_time": "2026-08-02T17:27:41.196Z",
+      "sdi_score": 49.568,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.168636,
+          "z_score": 12.111106
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -8.745975,
+          "z_score": -1.388645
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.038539,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.666667,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-004",
+      "timestamp": "2026-08-02T12:27:46.038Z",
+      "start_time": "2026-08-02T12:27:46.038Z",
+      "end_time": "2026-08-02T13:01:36.056Z",
+      "sdi_score": 48.4748,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.040594,
+          "z_score": 1.815081
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -16.292362,
+          "z_score": -3.593476
+        },
+        "geomagnetic": {
+          "kp": 4.0,
+          "ap": 27.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.050608,
+          "anomaly_points": 33
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 33.833633,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 4.0,
+        "peak_ap": 27.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-001",
+      "timestamp": "2026-07-21T13:53:57.218Z",
+      "start_time": "2026-07-21T13:53:57.218Z",
+      "end_time": "2026-07-21T13:54:02.218Z",
+      "sdi_score": 46.2535,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.132126,
+          "z_score": 9.175244
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -13.03152,
+          "z_score": -2.640755
+        },
+        "geomagnetic": {
+          "kp": 2.667,
+          "ap": 12.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.033673,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.083333,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.667,
+        "peak_ap": 12.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-002",
+      "timestamp": "2026-07-21T10:34:42.107Z",
+      "start_time": "2026-07-21T10:34:42.107Z",
+      "end_time": "2026-07-21T10:52:37.117Z",
+      "sdi_score": 45.2744,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.090351,
+          "z_score": 5.816046
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 3.506387,
+          "z_score": 2.191131
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.073936,
+          "anomaly_points": 11
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 17.916833,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Significant alpha/proton composition change",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-001",
+      "timestamp": "2026-07-20T11:00:46.363Z",
+      "start_time": "2026-07-20T11:00:46.363Z",
+      "end_time": "2026-07-20T11:08:11.368Z",
+      "sdi_score": 44.6178,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.00618,
+          "z_score": -0.952266
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -6.95714,
+          "z_score": -0.866001
+        },
+        "geomagnetic": {
+          "kp": 0.667,
+          "ap": 3.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.119668,
+          "anomaly_points": 13
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 7.41675,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.667,
+        "peak_ap": 3.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-005",
+      "timestamp": "2026-08-02T13:32:26.072Z",
+      "start_time": "2026-08-02T13:32:26.072Z",
+      "end_time": "2026-08-02T13:41:26.077Z",
+      "sdi_score": 44.08,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.052859,
+          "z_score": 2.801325
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -11.524372,
+          "z_score": -2.200411
+        },
+        "geomagnetic": {
+          "kp": 4.0,
+          "ap": 27.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.025973,
+          "anomaly_points": 3
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 9.000083,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 4.0,
+        "peak_ap": 27.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-006",
+      "timestamp": "2026-08-02T22:55:36.359Z",
+      "start_time": "2026-08-02T22:55:36.359Z",
+      "end_time": "2026-08-02T23:28:41.375Z",
+      "sdi_score": 42.7789,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.007422,
+          "z_score": -0.852321
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -15.378722,
+          "z_score": -3.326537
+        },
+        "geomagnetic": {
+          "kp": 1.667,
+          "ap": 6.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.074638,
+          "anomaly_points": 41
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 33.0836,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.667,
+        "peak_ap": 6.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-04-002",
+      "timestamp": "2026-07-04T13:18:13.879Z",
+      "start_time": "2026-07-04T13:18:13.879Z",
+      "end_time": "2026-07-04T13:50:13.896Z",
+      "sdi_score": 42.5066,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.039138,
+          "z_score": 1.697935
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -4.624227,
+          "z_score": -0.184393
+        },
+        "geomagnetic": {
+          "kp": 6.667,
+          "ap": 111.0,
+          "kp_z_score": null,
+          "activity_level": "STORM"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.050354,
+          "anomaly_points": 64
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 32.000283,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 6.667,
+        "peak_ap": 111.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "Strong geomagnetic activity",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-002",
+      "timestamp": "2026-07-20T11:19:46.374Z",
+      "start_time": "2026-07-20T11:19:46.374Z",
+      "end_time": "2026-07-20T11:29:31.379Z",
+      "sdi_score": 41.5702,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.015103,
+          "z_score": -0.234686
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -8.042141,
+          "z_score": -1.183006
+        },
+        "geomagnetic": {
+          "kp": 0.667,
+          "ap": 3.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.122255,
+          "anomaly_points": 12
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 9.750083,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.667,
+        "peak_ap": 3.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-001",
+      "timestamp": "2026-07-23T14:01:28.724Z",
+      "start_time": "2026-07-23T14:01:28.724Z",
+      "end_time": "2026-07-23T14:10:08.729Z",
+      "sdi_score": 41.4258,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.007772,
+          "z_score": -0.824214
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -11.100224,
+          "z_score": -2.076487
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.077285,
+          "anomaly_points": 9
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 8.66675,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-04-003",
+      "timestamp": "2026-07-04T14:23:53.914Z",
+      "start_time": "2026-07-04T14:23:53.914Z",
+      "end_time": "2026-07-04T15:54:38.961Z",
+      "sdi_score": 41.1225,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.026229,
+          "z_score": 0.659948
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -6.380414,
+          "z_score": -0.697499
+        },
+        "geomagnetic": {
+          "kp": 6.667,
+          "ap": 111.0,
+          "kp_z_score": null,
+          "activity_level": "STORM"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.065367,
+          "anomaly_points": 261
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 90.750783,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 6.667,
+        "peak_ap": 111.0
+      },
+      "drivers": [
+        "Strong geomagnetic activity",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-002",
+      "timestamp": "2026-07-23T16:52:03.818Z",
+      "start_time": "2026-07-23T16:52:03.818Z",
+      "end_time": "2026-07-23T17:45:23.847Z",
+      "sdi_score": 41.0191,
+      "confidence": 1.0,
+      "severity": "MEDIUM",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.006745,
+          "z_score": -0.906793
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -11.165723,
+          "z_score": -2.095624
+        },
+        "geomagnetic": {
+          "kp": 5.333,
+          "ap": 56.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.053705,
+          "anomaly_points": 52
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 53.333817,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.333,
+        "peak_ap": 56.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-003",
+      "timestamp": "2026-07-21T16:47:37.314Z",
+      "start_time": "2026-07-21T16:47:37.314Z",
+      "end_time": "2026-07-21T17:56:42.352Z",
+      "sdi_score": 39.3598,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.015775,
+          "z_score": -0.180698
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -10.844356,
+          "z_score": -2.00173
+        },
+        "geomagnetic": {
+          "kp": 2.667,
+          "ap": 12.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.089639,
+          "anomaly_points": 73
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 69.083967,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.667,
+        "peak_ap": 12.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-004",
+      "timestamp": "2026-07-21T15:52:07.284Z",
+      "start_time": "2026-07-21T15:52:07.284Z",
+      "end_time": "2026-07-21T16:37:17.309Z",
+      "sdi_score": 38.6869,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.015234,
+          "z_score": -0.224187
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -14.513468,
+          "z_score": -3.073736
+        },
+        "geomagnetic": {
+          "kp": 2.667,
+          "ap": 12.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.071239,
+          "anomaly_points": 40
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 45.167083,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.667,
+        "peak_ap": 12.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-04-004",
+      "timestamp": "2026-07-04T12:50:33.865Z",
+      "start_time": "2026-07-04T12:50:33.865Z",
+      "end_time": "2026-07-04T12:52:53.866Z",
+      "sdi_score": 38.4807,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.052022,
+          "z_score": 2.733955
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 4.934368,
+          "z_score": 2.608345
+        },
+        "geomagnetic": {
+          "kp": 6.667,
+          "ap": 111.0,
+          "kp_z_score": null,
+          "activity_level": "STORM"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.025294,
+          "anomaly_points": 3
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 2.33335,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 6.667,
+        "peak_ap": 111.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "Strong geomagnetic activity",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-007",
+      "timestamp": "2026-08-02T16:02:56.152Z",
+      "start_time": "2026-08-02T16:02:56.152Z",
+      "end_time": "2026-08-02T16:10:11.156Z",
+      "sdi_score": 38.4406,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.027777,
+          "z_score": 0.784384
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -9.173096,
+          "z_score": -1.513438
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.051315,
+          "anomaly_points": 30
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 7.250067,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-005",
+      "timestamp": "2026-07-21T14:22:07.234Z",
+      "start_time": "2026-07-21T14:22:07.234Z",
+      "end_time": "2026-07-21T14:43:27.246Z",
+      "sdi_score": 37.777,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.008581,
+          "z_score": -0.759133
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -14.422608,
+          "z_score": -3.047189
+        },
+        "geomagnetic": {
+          "kp": 2.667,
+          "ap": 12.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.053819,
+          "anomaly_points": 8
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 21.333533,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.667,
+        "peak_ap": 12.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-003",
+      "timestamp": "2026-07-23T17:57:53.853Z",
+      "start_time": "2026-07-23T17:57:53.853Z",
+      "end_time": "2026-07-23T18:08:03.859Z",
+      "sdi_score": 37.3649,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.007233,
+          "z_score": -0.867573
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -11.085011,
+          "z_score": -2.072042
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.037245,
+          "anomaly_points": 13
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 10.166767,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-008",
+      "timestamp": "2026-08-02T19:03:41.244Z",
+      "start_time": "2026-08-02T19:03:41.244Z",
+      "end_time": "2026-08-02T19:26:01.255Z",
+      "sdi_score": 37.1852,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.024366,
+          "z_score": 0.510141
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -2.472589,
+          "z_score": 0.444252
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.097917,
+          "anomaly_points": 11
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 22.333517,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-04-005",
+      "timestamp": "2026-07-04T02:21:03.547Z",
+      "start_time": "2026-07-04T02:21:03.547Z",
+      "end_time": "2026-07-04T02:22:53.548Z",
+      "sdi_score": 37.0388,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.023403,
+          "z_score": 0.432671
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -15.79465,
+          "z_score": -3.448059
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.028758,
+          "anomaly_points": 5
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 1.83335,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-004",
+      "timestamp": "2026-07-23T16:20:03.801Z",
+      "start_time": "2026-07-23T16:20:03.801Z",
+      "end_time": "2026-07-23T16:37:38.810Z",
+      "sdi_score": 36.4811,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.007642,
+          "z_score": -0.834693
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -10.094895,
+          "z_score": -1.78276
+        },
+        "geomagnetic": {
+          "kp": 5.333,
+          "ap": 56.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.041841,
+          "anomaly_points": 17
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 17.583483,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.333,
+        "peak_ap": 56.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-005",
+      "timestamp": "2026-07-23T12:05:58.661Z",
+      "start_time": "2026-07-23T12:05:58.661Z",
+      "end_time": "2026-07-23T12:14:08.665Z",
+      "sdi_score": 36.2356,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.011022,
+          "z_score": -0.56289
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -7.492292,
+          "z_score": -1.022357
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.07792,
+          "anomaly_points": 55
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 8.166733,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-003",
+      "timestamp": "2026-07-20T22:25:41.734Z",
+      "start_time": "2026-07-20T22:25:41.734Z",
+      "end_time": "2026-07-20T22:39:56.741Z",
+      "sdi_score": 35.1185,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.008262,
+          "z_score": -0.784813
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -5.246119,
+          "z_score": -0.366092
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.090861,
+          "anomaly_points": 56
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 14.250117,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-006",
+      "timestamp": "2026-07-23T18:23:33.867Z",
+      "start_time": "2026-07-23T18:23:33.867Z",
+      "end_time": "2026-07-23T18:30:58.870Z",
+      "sdi_score": 34.3329,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.009279,
+          "z_score": -0.703045
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -10.995312,
+          "z_score": -2.045835
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.029914,
+          "anomaly_points": 8
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 7.416717,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-22-001",
+      "timestamp": "2026-07-22T03:34:37.644Z",
+      "start_time": "2026-07-22T03:34:37.644Z",
+      "end_time": "2026-07-22T03:40:37.647Z",
+      "sdi_score": 33.8607,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.094107,
+          "z_score": 6.118102
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -5.00501,
+          "z_score": -0.295646
+        },
+        "geomagnetic": {
+          "kp": 2.667,
+          "ap": 12.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.016329,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 6.00005,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.667,
+        "peak_ap": 12.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-007",
+      "timestamp": "2026-07-23T19:16:23.894Z",
+      "start_time": "2026-07-23T19:16:23.894Z",
+      "end_time": "2026-07-23T19:18:53.895Z",
+      "sdi_score": 33.7833,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.007491,
+          "z_score": -0.846806
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -9.848739,
+          "z_score": -1.71084
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.028478,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 2.500017,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-006",
+      "timestamp": "2026-07-21T18:08:32.358Z",
+      "start_time": "2026-07-21T18:08:32.358Z",
+      "end_time": "2026-07-21T18:35:27.372Z",
+      "sdi_score": 33.2256,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.035281,
+          "z_score": 1.387818
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -8.097528,
+          "z_score": -1.199188
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.041713,
+          "anomaly_points": 13
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 26.9169,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-008",
+      "timestamp": "2026-07-23T18:44:03.877Z",
+      "start_time": "2026-07-23T18:44:03.877Z",
+      "end_time": "2026-07-23T19:06:23.889Z",
+      "sdi_score": 33.2084,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.010883,
+          "z_score": -0.574071
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -11.441514,
+          "z_score": -2.176202
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.02709,
+          "anomaly_points": 8
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 22.333533,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-08-001",
+      "timestamp": "2026-07-08T04:20:06.656Z",
+      "start_time": "2026-07-08T04:20:06.656Z",
+      "end_time": "2026-07-08T04:26:16.659Z",
+      "sdi_score": 33.1727,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.038965,
+          "z_score": 1.684077
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -9.812587,
+          "z_score": -1.700278
+        },
+        "geomagnetic": {
+          "kp": 3.333,
+          "ap": 18.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.024342,
+          "anomaly_points": 5
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 6.166717,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.333,
+        "peak_ap": 18.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-007",
+      "timestamp": "2026-07-21T21:09:47.451Z",
+      "start_time": "2026-07-21T21:09:47.451Z",
+      "end_time": "2026-07-21T21:17:22.455Z",
+      "sdi_score": 32.7373,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.009974,
+          "z_score": -0.647149
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -7.434179,
+          "z_score": -1.005378
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.062023,
+          "anomaly_points": 4
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 7.5834,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-009",
+      "timestamp": "2026-08-02T20:04:36.274Z",
+      "start_time": "2026-08-02T20:04:36.274Z",
+      "end_time": "2026-08-02T20:16:06.280Z",
+      "sdi_score": 32.3316,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.01174,
+          "z_score": -0.505154
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 0.181439,
+          "z_score": 1.21968
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.088592,
+          "anomaly_points": 7
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 11.5001,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-001",
+      "timestamp": "2026-07-10T09:20:25.881Z",
+      "start_time": "2026-07-10T09:20:25.881Z",
+      "end_time": "2026-07-10T09:20:25.881Z",
+      "sdi_score": 31.8028,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.028496,
+          "z_score": 0.842194
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.05741,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-22-002",
+      "timestamp": "2026-07-22T02:09:52.601Z",
+      "start_time": "2026-07-22T02:09:52.601Z",
+      "end_time": "2026-07-22T02:56:37.624Z",
+      "sdi_score": 31.0508,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.014659,
+          "z_score": -0.270461
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -6.87608,
+          "z_score": -0.842318
+        },
+        "geomagnetic": {
+          "kp": 1.667,
+          "ap": 6.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.077235,
+          "anomaly_points": 59
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 46.750383,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.667,
+        "peak_ap": 6.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-009",
+      "timestamp": "2026-07-23T19:31:03.901Z",
+      "start_time": "2026-07-23T19:31:03.901Z",
+      "end_time": "2026-07-23T19:39:18.906Z",
+      "sdi_score": 30.9932,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.009893,
+          "z_score": -0.653689
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -11.306873,
+          "z_score": -2.136864
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.016717,
+          "anomaly_points": 3
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 8.250083,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-03-003",
+      "timestamp": "2026-07-03T22:19:38.429Z",
+      "start_time": "2026-07-03T22:19:38.429Z",
+      "end_time": "2026-07-03T22:20:08.430Z",
+      "sdi_score": 30.6039,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.033837,
+          "z_score": 1.271721
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 7.140254,
+          "z_score": 3.252839
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.061428,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.500017,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-008",
+      "timestamp": "2026-07-21T11:30:27.138Z",
+      "start_time": "2026-07-21T11:30:27.138Z",
+      "end_time": "2026-07-21T11:43:52.145Z",
+      "sdi_score": 29.481,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.024638,
+          "z_score": 0.531995
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 0.55672,
+          "z_score": 1.329326
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.076557,
+          "anomaly_points": 17
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 13.416783,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-03-004",
+      "timestamp": "2026-07-03T23:14:38.456Z",
+      "start_time": "2026-07-03T23:14:38.456Z",
+      "end_time": "2026-07-03T23:23:08.460Z",
+      "sdi_score": 29.2496,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.020716,
+          "z_score": 0.216641
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 6.601573,
+          "z_score": 3.095453
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.083989,
+          "anomaly_points": 32
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 8.500067,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "Strong solar-wind plasma anomaly",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-002",
+      "timestamp": "2026-07-10T10:32:30.920Z",
+      "start_time": "2026-07-10T10:32:30.920Z",
+      "end_time": "2026-07-10T10:38:30.924Z",
+      "sdi_score": 27.6931,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.023071,
+          "z_score": 0.405967
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -10.071362,
+          "z_score": -1.775884
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.037897,
+          "anomaly_points": 3
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 6.000067,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-009",
+      "timestamp": "2026-07-21T10:06:52.093Z",
+      "start_time": "2026-07-21T10:06:52.093Z",
+      "end_time": "2026-07-21T10:06:52.093Z",
+      "sdi_score": 27.4231,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.038178,
+          "z_score": 1.620762
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.017763,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "Significant alpha/proton composition change",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-22-003",
+      "timestamp": "2026-07-22T01:16:52.574Z",
+      "start_time": "2026-07-22T01:16:52.574Z",
+      "end_time": "2026-07-22T01:39:12.585Z",
+      "sdi_score": 27.3728,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.010421,
+          "z_score": -0.611236
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -3.923693,
+          "z_score": 0.020282
+        },
+        "geomagnetic": {
+          "kp": 1.667,
+          "ap": 6.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.065328,
+          "anomaly_points": 15
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 22.333517,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.667,
+        "peak_ap": 6.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-010",
+      "timestamp": "2026-07-21T14:53:37.251Z",
+      "start_time": "2026-07-21T14:53:37.251Z",
+      "end_time": "2026-07-21T14:56:57.253Z",
+      "sdi_score": 27.2502,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.00717,
+          "z_score": -0.872656
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -12.445752,
+          "z_score": -2.469611
+        },
+        "geomagnetic": {
+          "kp": 2.667,
+          "ap": 12.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.016849,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 3.333367,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.667,
+        "peak_ap": 12.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-003",
+      "timestamp": "2026-07-10T09:38:35.890Z",
+      "start_time": "2026-07-10T09:38:35.890Z",
+      "end_time": "2026-07-10T10:05:50.905Z",
+      "sdi_score": 26.6677,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.017959,
+          "z_score": -0.005063
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -11.169563,
+          "z_score": -2.096746
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.040078,
+          "anomaly_points": 9
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 27.25025,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "Strong southward magnetic-field disturbance",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-004",
+      "timestamp": "2026-07-10T05:15:28.242Z",
+      "start_time": "2026-07-10T05:15:28.242Z",
+      "end_time": "2026-07-10T05:23:18.246Z",
+      "sdi_score": 26.5503,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.0209,
+          "z_score": 0.23145
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -7.798521,
+          "z_score": -1.111827
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.047008,
+          "anomaly_points": 8
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 7.8334,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-004",
+      "timestamp": "2026-07-20T18:41:01.619Z",
+      "start_time": "2026-07-20T18:41:01.619Z",
+      "end_time": "2026-07-20T18:44:26.621Z",
+      "sdi_score": 26.074,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.004746,
+          "z_score": -1.067562
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -7.779571,
+          "z_score": -1.106291
+        },
+        "geomagnetic": {
+          "kp": 0.667,
+          "ap": 3.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.039686,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 3.4167,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.667,
+        "peak_ap": 3.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-010",
+      "timestamp": "2026-08-02T00:38:25.679Z",
+      "start_time": "2026-08-02T00:38:25.679Z",
+      "end_time": "2026-08-02T00:38:25.679Z",
+      "sdi_score": 25.7508,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.333,
+          "ap": 2.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.058971,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.333,
+        "peak_ap": 2.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-03-005",
+      "timestamp": "2026-07-03T20:01:58.362Z",
+      "start_time": "2026-07-03T20:01:58.362Z",
+      "end_time": "2026-07-03T20:02:03.362Z",
+      "sdi_score": 25.6947,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.015486,
+          "z_score": -0.203954
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -4.421806,
+          "z_score": -0.125252
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.05775,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.083333,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-005",
+      "timestamp": "2026-07-20T15:05:36.501Z",
+      "start_time": "2026-07-20T15:05:36.501Z",
+      "end_time": "2026-07-20T15:05:36.501Z",
+      "sdi_score": 25.4347,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.028889,
+          "z_score": 0.873821
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.333,
+          "ap": 2.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.055284,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.333,
+        "peak_ap": 2.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-006",
+      "timestamp": "2026-07-20T03:14:46.120Z",
+      "start_time": "2026-07-20T03:14:46.120Z",
+      "end_time": "2026-07-20T03:21:21.123Z",
+      "sdi_score": 24.9339,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -4.827193,
+          "z_score": -0.243694
+        },
+        "geomagnetic": {
+          "kp": 0.333,
+          "ap": 2.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.057658,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 6.583383,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.333,
+        "peak_ap": 2.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-005",
+      "timestamp": "2026-07-10T10:55:00.934Z",
+      "start_time": "2026-07-10T10:55:00.934Z",
+      "end_time": "2026-07-10T11:06:20.941Z",
+      "sdi_score": 24.6432,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.012877,
+          "z_score": -0.413684
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -4.547743,
+          "z_score": -0.162047
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.047519,
+          "anomaly_points": 5
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 11.33345,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-011",
+      "timestamp": "2026-08-02T17:45:26.205Z",
+      "start_time": "2026-08-02T17:45:26.205Z",
+      "end_time": "2026-08-02T17:47:26.206Z",
+      "sdi_score": 24.2488,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.019646,
+          "z_score": 0.130612
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -6.778779,
+          "z_score": -0.813889
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.021765,
+          "anomaly_points": 7
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 2.000017,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-007",
+      "timestamp": "2026-07-20T02:29:36.097Z",
+      "start_time": "2026-07-20T02:29:36.097Z",
+      "end_time": "2026-07-20T02:29:36.097Z",
+      "sdi_score": 23.9194,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.667,
+          "ap": 3.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.052295,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.667,
+        "peak_ap": 3.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-04-006",
+      "timestamp": "2026-07-04T13:06:58.873Z",
+      "start_time": "2026-07-04T13:06:58.873Z",
+      "end_time": "2026-07-04T13:06:58.873Z",
+      "sdi_score": 23.4619,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.024913,
+          "z_score": 0.554086
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 6.667,
+          "ap": 111.0,
+          "kp_z_score": null,
+          "activity_level": "STORM"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.004723,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 6.667,
+        "peak_ap": 111.0
+      },
+      "drivers": [
+        "Strong geomagnetic activity",
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-008",
+      "timestamp": "2026-07-20T10:21:46.342Z",
+      "start_time": "2026-07-20T10:21:46.342Z",
+      "end_time": "2026-07-20T10:21:46.342Z",
+      "sdi_score": 23.3097,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.006336,
+          "z_score": -0.939723
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.667,
+          "ap": 3.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.044475,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.667,
+        "peak_ap": 3.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-012",
+      "timestamp": "2026-08-02T16:39:11.171Z",
+      "start_time": "2026-08-02T16:39:11.171Z",
+      "end_time": "2026-08-02T16:39:11.171Z",
+      "sdi_score": 22.8504,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.012982,
+          "z_score": -0.405235
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.017711,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-010",
+      "timestamp": "2026-07-23T20:20:48.926Z",
+      "start_time": "2026-07-23T20:20:48.926Z",
+      "end_time": "2026-07-23T20:20:48.926Z",
+      "sdi_score": 22.1636,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.006122,
+          "z_score": -0.956887
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 5.667,
+          "ap": 67.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.00092,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.667,
+        "peak_ap": 67.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-009",
+      "timestamp": "2026-07-20T14:14:41.472Z",
+      "start_time": "2026-07-20T14:14:41.472Z",
+      "end_time": "2026-07-20T14:15:11.472Z",
+      "sdi_score": 22.034,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.007034,
+          "z_score": -0.883544
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -6.601484,
+          "z_score": -0.762089
+        },
+        "geomagnetic": {
+          "kp": 0.667,
+          "ap": 3.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.033191,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.5,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.667,
+        "peak_ap": 3.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-22-004",
+      "timestamp": "2026-07-22T00:14:07.543Z",
+      "start_time": "2026-07-22T00:14:07.543Z",
+      "end_time": "2026-07-22T00:15:22.543Z",
+      "sdi_score": 21.6137,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.015606,
+          "z_score": -0.194237
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -5.802337,
+          "z_score": -0.528602
+        },
+        "geomagnetic": {
+          "kp": 1.667,
+          "ap": 6.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.046032,
+          "anomaly_points": 3
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 1.25,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.667,
+        "peak_ap": 6.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-006",
+      "timestamp": "2026-07-10T02:11:38.147Z",
+      "start_time": "2026-07-10T02:11:38.147Z",
+      "end_time": "2026-07-10T02:19:18.151Z",
+      "sdi_score": 21.3007,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.020668,
+          "z_score": 0.212733
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -5.689209,
+          "z_score": -0.495549
+        },
+        "geomagnetic": {
+          "kp": 1.667,
+          "ap": 6.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.044748,
+          "anomaly_points": 12
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 7.666733,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.667,
+        "peak_ap": 6.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-011",
+      "timestamp": "2026-07-23T22:55:09.003Z",
+      "start_time": "2026-07-23T22:55:09.003Z",
+      "end_time": "2026-07-23T22:55:09.003Z",
+      "sdi_score": 21.1398,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.006121,
+          "z_score": -0.956949
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.333,
+          "ap": 18.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.017983,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.333,
+        "peak_ap": 18.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-012",
+      "timestamp": "2026-07-23T15:25:33.771Z",
+      "start_time": "2026-07-23T15:25:33.771Z",
+      "end_time": "2026-07-23T15:25:33.771Z",
+      "sdi_score": 20.7234,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.007911,
+          "z_score": -0.81303
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 5.333,
+          "ap": 56.0,
+          "kp_z_score": null,
+          "activity_level": "ACTIVE"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.003457,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 5.333,
+        "peak_ap": 56.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-15-001",
+      "timestamp": "2026-07-15T00:06:09.617Z",
+      "start_time": "2026-07-15T00:06:09.617Z",
+      "end_time": "2026-07-15T00:21:04.625Z",
+      "sdi_score": 20.1474,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.002488,
+          "z_score": -1.24912
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -1.019072,
+          "z_score": 0.868926
+        },
+        "geomagnetic": {
+          "kp": 2.667,
+          "ap": 12.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.024056,
+          "anomaly_points": 37
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 14.9168,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.667,
+        "peak_ap": 12.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-01-001",
+      "timestamp": "2026-08-01T20:26:30.555Z",
+      "start_time": "2026-08-01T20:26:30.555Z",
+      "end_time": "2026-08-01T20:38:25.561Z",
+      "sdi_score": 19.1404,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.016079,
+          "z_score": -0.156222
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -4.945965,
+          "z_score": -0.278395
+        },
+        "geomagnetic": {
+          "kp": 0.0,
+          "ap": 0.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.052248,
+          "anomaly_points": 5
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 11.916767,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.0,
+        "peak_ap": 0.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-011",
+      "timestamp": "2026-07-21T11:08:42.126Z",
+      "start_time": "2026-07-21T11:08:42.126Z",
+      "end_time": "2026-07-21T11:18:57.132Z",
+      "sdi_score": 18.8701,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.004481,
+          "z_score": -1.088875
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 4.320172,
+          "z_score": 2.428895
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.01966,
+          "anomaly_points": 4
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 10.2501,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-010",
+      "timestamp": "2026-07-20T17:04:46.567Z",
+      "start_time": "2026-07-20T17:04:46.567Z",
+      "end_time": "2026-07-20T17:04:46.567Z",
+      "sdi_score": 18.2201,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.030585,
+          "z_score": 1.010218
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.333,
+          "ap": 2.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.028745,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.333,
+        "peak_ap": 2.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-007",
+      "timestamp": "2026-07-10T04:54:33.232Z",
+      "start_time": "2026-07-10T04:54:33.232Z",
+      "end_time": "2026-07-10T04:54:58.232Z",
+      "sdi_score": 18.1018,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.024306,
+          "z_score": 0.505279
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -6.083891,
+          "z_score": -0.610864
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.013007,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.416667,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-011",
+      "timestamp": "2026-07-20T19:07:31.633Z",
+      "start_time": "2026-07-20T19:07:31.633Z",
+      "end_time": "2026-07-20T19:07:31.633Z",
+      "sdi_score": 17.5859,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.012747,
+          "z_score": -0.424199
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.667,
+          "ap": 3.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.039938,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.667,
+        "peak_ap": 3.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-07-001",
+      "timestamp": "2026-07-07T04:03:15.871Z",
+      "start_time": "2026-07-07T04:03:15.871Z",
+      "end_time": "2026-07-07T04:03:15.871Z",
+      "sdi_score": 16.4521,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.036343,
+          "z_score": 1.473185
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.006252,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-012",
+      "timestamp": "2026-07-21T02:05:36.843Z",
+      "start_time": "2026-07-21T02:05:36.843Z",
+      "end_time": "2026-07-21T02:06:16.844Z",
+      "sdi_score": 15.718,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.010748,
+          "z_score": -0.584905
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -2.490337,
+          "z_score": 0.439066
+        },
+        "geomagnetic": {
+          "kp": 2.0,
+          "ap": 7.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.023119,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.666683,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.0,
+        "peak_ap": 7.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-013",
+      "timestamp": "2026-08-02T18:53:26.239Z",
+      "start_time": "2026-08-02T18:53:26.239Z",
+      "end_time": "2026-08-02T18:53:26.239Z",
+      "sdi_score": 15.5692,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.01904,
+          "z_score": 0.081867
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.020846,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-28-001",
+      "timestamp": "2026-07-28T13:53:02.420Z",
+      "start_time": "2026-07-28T13:53:02.420Z",
+      "end_time": "2026-07-28T13:53:02.420Z",
+      "sdi_score": 15.557,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 2.0,
+          "ap": 7.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.023142,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.0,
+        "peak_ap": 7.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-09-001",
+      "timestamp": "2026-07-09T05:48:57.481Z",
+      "start_time": "2026-07-09T05:48:57.481Z",
+      "end_time": "2026-07-09T05:48:57.481Z",
+      "sdi_score": 15.4872,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.001485,
+          "z_score": -1.329779
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.006983,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-013",
+      "timestamp": "2026-07-23T14:24:28.737Z",
+      "start_time": "2026-07-23T14:24:28.737Z",
+      "end_time": "2026-07-23T14:40:53.746Z",
+      "sdi_score": 15.2654,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.015025,
+          "z_score": -0.240978
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -1.573636,
+          "z_score": 0.706899
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.026655,
+          "anomaly_points": 6
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 16.416817,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-12-001",
+      "timestamp": "2026-07-12T15:58:42.767Z",
+      "start_time": "2026-07-12T15:58:42.767Z",
+      "end_time": "2026-07-12T15:58:42.767Z",
+      "sdi_score": 15.2367,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.027759,
+          "z_score": 0.782956
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.333,
+          "ap": 18.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.003832,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.333,
+        "peak_ap": 18.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-23-014",
+      "timestamp": "2026-07-23T12:40:03.680Z",
+      "start_time": "2026-07-23T12:40:03.680Z",
+      "end_time": "2026-07-23T12:40:43.680Z",
+      "sdi_score": 15.0052,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.010946,
+          "z_score": -0.56896
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -0.938755,
+          "z_score": 0.892393
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.019458,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.666667,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-01-002",
+      "timestamp": "2026-08-01T23:43:25.652Z",
+      "start_time": "2026-08-01T23:43:25.652Z",
+      "end_time": "2026-08-01T23:43:25.652Z",
+      "sdi_score": 14.7269,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.01857,
+          "z_score": 0.044039
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.038616,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-013",
+      "timestamp": "2026-07-21T22:30:32.491Z",
+      "start_time": "2026-07-21T22:30:32.491Z",
+      "end_time": "2026-07-21T22:30:32.491Z",
+      "sdi_score": 14.6228,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.006568,
+          "z_score": -0.921009
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.000728,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-19-001",
+      "timestamp": "2026-07-19T20:36:15.919Z",
+      "start_time": "2026-07-19T20:36:15.919Z",
+      "end_time": "2026-07-19T20:38:20.920Z",
+      "sdi_score": 14.6019,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -4.708098,
+          "z_score": -0.208898
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.020683,
+          "anomaly_points": 2
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 2.08335,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-014",
+      "timestamp": "2026-08-02T20:59:31.301Z",
+      "start_time": "2026-08-02T20:59:31.301Z",
+      "end_time": "2026-08-02T21:09:01.306Z",
+      "sdi_score": 14.3484,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.00616,
+          "z_score": -0.953851
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 3.639595,
+          "z_score": 2.230051
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.005274,
+          "anomaly_points": 4
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 9.500083,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-09-002",
+      "timestamp": "2026-07-09T11:23:32.665Z",
+      "start_time": "2026-07-09T11:23:32.665Z",
+      "end_time": "2026-07-09T11:23:32.665Z",
+      "sdi_score": 13.6753,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.023898,
+          "z_score": 0.472473
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 4.0,
+          "ap": 27.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.001783,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 4.0,
+        "peak_ap": 27.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-015",
+      "timestamp": "2026-08-02T19:43:36.264Z",
+      "start_time": "2026-08-02T19:43:36.264Z",
+      "end_time": "2026-08-02T19:46:11.265Z",
+      "sdi_score": 12.7472,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.011797,
+          "z_score": -0.500528
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 5.65821,
+          "z_score": 2.81983
+        },
+        "geomagnetic": {
+          "kp": 3.667,
+          "ap": 22.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.010919,
+          "anomaly_points": 5
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 2.58335,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.667,
+        "peak_ap": 22.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-01-003",
+      "timestamp": "2026-08-01T21:07:15.575Z",
+      "start_time": "2026-08-01T21:07:15.575Z",
+      "end_time": "2026-08-01T21:38:15.590Z",
+      "sdi_score": 12.5722,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.019594,
+          "z_score": 0.12637
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -5.326744,
+          "z_score": -0.389648
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.018417,
+          "anomaly_points": 9
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 31.00025,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-01-004",
+      "timestamp": "2026-08-01T22:53:15.627Z",
+      "start_time": "2026-08-01T22:53:15.627Z",
+      "end_time": "2026-08-01T22:56:15.629Z",
+      "sdi_score": 11.927,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.015607,
+          "z_score": -0.194191
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -4.282474,
+          "z_score": -0.084543
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.018206,
+          "anomaly_points": 3
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 3.000033,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-014",
+      "timestamp": "2026-07-21T18:51:07.380Z",
+      "start_time": "2026-07-21T18:51:07.380Z",
+      "end_time": "2026-07-21T18:51:07.380Z",
+      "sdi_score": 11.9059,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.011574,
+          "z_score": -0.518518
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.002753,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-20-012",
+      "timestamp": "2026-07-20T06:15:11.211Z",
+      "start_time": "2026-07-20T06:15:11.211Z",
+      "end_time": "2026-07-20T06:15:11.211Z",
+      "sdi_score": 11.2045,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.019687,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-008",
+      "timestamp": "2026-07-10T04:29:08.218Z",
+      "start_time": "2026-07-10T04:29:08.218Z",
+      "end_time": "2026-07-10T04:29:58.219Z",
+      "sdi_score": 10.9283,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.022986,
+          "z_score": 0.399137
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": 0.099437,
+          "z_score": 1.195721
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.01149,
+          "anomaly_points": 4
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.83335,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-015",
+      "timestamp": "2026-07-21T12:38:57.176Z",
+      "start_time": "2026-07-21T12:38:57.176Z",
+      "end_time": "2026-07-21T12:38:57.176Z",
+      "sdi_score": 10.7544,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.012097,
+          "z_score": -0.476456
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 2.667,
+          "ap": 12.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.00271,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.667,
+        "peak_ap": 12.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-10-009",
+      "timestamp": "2026-07-10T19:01:06.232Z",
+      "start_time": "2026-07-10T19:01:06.232Z",
+      "end_time": "2026-07-10T19:01:06.232Z",
+      "sdi_score": 9.8234,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.020405,
+          "z_score": 0.191656
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 2.333,
+          "ap": 9.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.009802,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 2.333,
+        "peak_ap": 9.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-21-016",
+      "timestamp": "2026-07-21T23:35:07.523Z",
+      "start_time": "2026-07-21T23:35:07.523Z",
+      "end_time": "2026-07-21T23:35:07.523Z",
+      "sdi_score": 9.6774,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.016038,
+          "z_score": -0.159533
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 3.0,
+          "ap": 15.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.005177,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 3.0,
+        "peak_ap": 15.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-19-002",
+      "timestamp": "2026-07-19T12:30:05.651Z",
+      "start_time": "2026-07-19T12:30:05.651Z",
+      "end_time": "2026-07-19T12:30:05.651Z",
+      "sdi_score": 7.288,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.333,
+          "ap": 2.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.014967,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.333,
+        "peak_ap": 2.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-19-003",
+      "timestamp": "2026-07-19T21:02:35.933Z",
+      "start_time": "2026-07-19T21:02:35.933Z",
+      "end_time": "2026-07-19T21:12:55.938Z",
+      "sdi_score": 7.2754,
+      "confidence": 1.0,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.015761,
+          "z_score": -0.181789
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": -2.943964,
+          "z_score": 0.30653
+        },
+        "geomagnetic": {
+          "kp": 0.333,
+          "ap": 2.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.009988,
+          "anomaly_points": 4
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 10.333417,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.333,
+        "peak_ap": 2.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "Aditya-L1 MAG",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-01-005",
+      "timestamp": "2026-08-01T23:25:35.643Z",
+      "start_time": "2026-08-01T23:25:35.643Z",
+      "end_time": "2026-08-01T23:25:35.643Z",
+      "sdi_score": 7.0563,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.0098,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-02-016",
+      "timestamp": "2026-08-02T10:40:25.981Z",
+      "start_time": "2026-08-02T10:40:25.981Z",
+      "end_time": "2026-08-02T10:40:25.981Z",
+      "sdi_score": 3.2657,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 1.0,
+          "ap": 4.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.000766,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 1.0,
+        "peak_ap": 4.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-19-004",
+      "timestamp": "2026-07-19T21:27:45.946Z",
+      "start_time": "2026-07-19T21:27:45.946Z",
+      "end_time": "2026-07-19T21:27:45.946Z",
+      "sdi_score": 3.0221,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.333,
+          "ap": 2.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.0048,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.333,
+        "peak_ap": 2.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-08-01-006",
+      "timestamp": "2026-08-01T18:28:30.496Z",
+      "start_time": "2026-08-01T18:28:30.496Z",
+      "end_time": "2026-08-01T18:28:30.496Z",
+      "sdi_score": 1.7995,
+      "confidence": 0.75,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": 0.020554,
+          "z_score": 0.203595
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.0,
+          "ap": 0.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.000327,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.0,
+        "peak_ap": 0.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    },
+    {
+      "event_id": "SW-2026-07-19-005",
+      "timestamp": "2026-07-19T23:16:56.000Z",
+      "start_time": "2026-07-19T23:16:56.000Z",
+      "end_time": "2026-07-19T23:16:56.000Z",
+      "sdi_score": 1.4609,
+      "confidence": 0.5,
+      "severity": "LOW",
+      "event_type": "SPACE_WEATHER_DISTURBANCE",
+      "components": {
+        "solar_wind": {
+          "density": {
+            "value": null,
+            "z_score": null
+          },
+          "speed": {
+            "value": null,
+            "z_score": null
+          },
+          "thermal_speed": {
+            "value": null,
+            "z_score": null
+          }
+        },
+        "alpha_proton_ratio": {
+          "value": null,
+          "z_score": null
+        },
+        "proton_flux": {
+          "value": null,
+          "z_score": null
+        },
+        "magnetic_field_bz": {
+          "value": null,
+          "z_score": null
+        },
+        "geomagnetic": {
+          "kp": 0.333,
+          "ap": 2.0,
+          "kp_z_score": null,
+          "activity_level": "QUIET"
+        },
+        "ml_anomaly": {
+          "anomaly_score": 0.001079,
+          "anomaly_points": 1
+        }
+      },
+      "event_summary": {
+        "duration_minutes": 0.0,
+        "peak_solar_wind_speed": null,
+        "peak_density": null,
+        "peak_thermal_speed": null,
+        "peak_kp": 0.333,
+        "peak_ap": 2.0
+      },
+      "drivers": [
+        "ML detected anomalous behaviour"
+      ],
+      "data_sources": [
+        "Aditya-L1 SWIS",
+        "GFZ Kp/ap"
+      ]
+    }
+  ]
+}
