@@ -26,7 +26,7 @@ from pathlib import Path
 logger = logging.getLogger("spaceweather.feeder")
 
 # How long to wait between successive event ingestions (seconds)
-INTERVAL_SECONDS: float = float(os.getenv("FEEDER_INTERVAL", "5"))
+INTERVAL_SECONDS: float = float(os.getenv("FEEDER_INTERVAL", "10"))
 
 _BACKEND_DIR = Path(__file__).resolve().parent.parent
 EVENTS_FILE = _BACKEND_DIR / "solar_events.json"
@@ -90,8 +90,8 @@ async def run() -> None:
 
             alert_level = classify_alert(sdi_score)
             alert_color = get_alert_color(alert_level)
-            infrastructure_risks = await map_infrastructure_risk(doc)
-            why = await explain_alert(doc)
+            infrastructure_risks = ["API calls disabled"]
+            why = "API calls disabled"
 
             enriched = {
                 **doc,
@@ -101,7 +101,7 @@ async def run() -> None:
                 "why": why,
             }
 
-            intelligence = await generate_intelligence_briefing(enriched)
+            intelligence = "API calls disabled"
 
             doc["alert_level"] = alert_level
             doc["alert_color"] = alert_color

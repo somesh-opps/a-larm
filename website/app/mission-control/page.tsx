@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { AlertTriangle, ChevronDown, Clock3, Crosshair, Download, Pause, Play, RotateCcw, ShieldAlert, Wind, Satellite, Navigation, Radio, Zap, BrainCircuit } from 'lucide-react'
 import { GlassCard, SectionLabel, Shell, StatusPill } from '@/components/site-shell'
 import { SdiHistoryChart } from '@/components/telemetry-chart'
-import { getHealth, getStatus, getHistory, getEvent, getIntelligenceLatest } from '@/lib/api'
+import { getDashboardSummary, getEvent } from '@/lib/api'
 
 // ─── Helpers ────────────────────────────────────────────────────────────────
 
@@ -166,13 +166,14 @@ export default function MissionControl() {
     async function checkBackend() {
       if (isReplaying) return
       try {
-        const health = await getHealth()
+        const summary = await getDashboardSummary()
+        const health = summary.health
         if (!health || health.status !== 'ok') throw new Error('unhealthy')
 
         setBackendStatus('ONLINE')
         setDataMode('LIVE MODE')
 
-        const data = await getStatus()
+        const data = summary.status
         if (data) {
           if (data.sdi_score !== undefined) setSdiScore(data.sdi_score)
           if (data.alert_level !== undefined) setAlertLevel(data.alert_level)
@@ -231,9 +232,9 @@ export default function MissionControl() {
           setIsSwisLive(hasLiveSwis)
         }
 
-        // Fetch history separately
+        // History from summary
         try {
-          const hRaw: any[] = await getHistory(60)
+          const hRaw: any[] = summary.history || []
           if (Array.isArray(hRaw) && hRaw.length > 0) {
             // Compute sdi change: latest vs second-latest
             if (hRaw.length >= 2) {
@@ -252,9 +253,9 @@ export default function MissionControl() {
           setHistoryError(true)
         }
 
-        // Fetch AI intelligence briefing
+        // AI intelligence briefing from summary
         try {
-          const intel = await getIntelligenceLatest()
+          const intel = summary.intelligence
           if (intel?.briefing) {
             setIntelligenceBriefing(intel.briefing)
             setIntelligenceModel(intel.model || null)
@@ -270,7 +271,7 @@ export default function MissionControl() {
     }
 
     checkBackend()
-    const t = setInterval(checkBackend, 5000)
+    const t = setInterval(checkBackend, 10000)
     return () => clearInterval(t)
   }, [isReplaying])
 

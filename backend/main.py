@@ -121,15 +121,18 @@ try:
     from backend.routes.telemetry import router as telemetry_router
     from backend.routes.alerts import router as alerts_router, intelligence_router
     from backend.routes.risk import router as risk_router
+    from backend.routes.dashboard import router as dashboard_router
 except ImportError:
     from routes.telemetry import router as telemetry_router
     from routes.alerts import router as alerts_router, intelligence_router
     from routes.risk import router as risk_router
+    from routes.dashboard import router as dashboard_router
 
 app.include_router(telemetry_router)
 app.include_router(alerts_router)
 app.include_router(risk_router)
 app.include_router(intelligence_router)
+app.include_router(dashboard_router)
 
 
 # ---------------------------------------------------------------------------

@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 import { Download, Filter, CalendarDays, ArrowUpRight, BrainCircuit, ShieldAlert, Wind, Satellite, Radio, Zap } from 'lucide-react'
 import { GlassCard, Metric, SectionLabel, Shell, StatusPill } from '@/components/site-shell'
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
-import { getHealth, getStatus, getHistory } from '@/lib/api'
+import { getDashboardSummary } from '@/lib/api'
 
 // Static observation window chart data (Aditya-L1 Jul–Aug 2026 window)
 const mockTrendData = [
@@ -114,14 +114,15 @@ export default function Analytics() {
   useEffect(() => {
     async function checkBackend() {
       try {
-        const health = await getHealth()
+        const summary = await getDashboardSummary()
+        const health = summary.health
         if (health && health.status === 'ok') {
           setBackendStatus('ONLINE')
           setDataMode('LIVE MODE')
 
           // Fetch latest status for physical params
           try {
-            const status = await getStatus()
+            const status = summary.status
             if (status) {
               setCurrentSdi(status.sdi_score)
               setCurrentAlertLevel(status.alert_level || 'N/A')
@@ -164,7 +165,7 @@ export default function Analytics() {
 
           // Fetch history to derive real event counts and episode catalog
           try {
-            const hData = await getHistory(200)
+            const hData = summary.history || []
             if (Array.isArray(hData) && hData.length > 0) {
               const total = hData.length
               const normal = hData.filter(h => h.alert_level === 'NORMAL').length

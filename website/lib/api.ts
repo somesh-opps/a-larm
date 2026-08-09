@@ -10,6 +10,12 @@ export async function getHealth(): Promise<HealthResponse> {
   return res.json()
 }
 
+export async function getDashboardSummary(): Promise<any> {
+  const res = await fetch(`${BASE_URL}/api/dashboard/summary`, { cache: 'no-store' })
+  if (!res.ok) throw new Error('Dashboard summary fetch failed')
+  return res.json()
+}
+
 export async function getStatus(): Promise<any> {
   const res = await fetch(`${BASE_URL}/api/telemetry/status`, { cache: 'no-store' })
   if (!res.ok) throw new Error('Status fetch failed')
