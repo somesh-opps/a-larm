@@ -1,5 +1,7 @@
 # Environments
 .env
+.env.*
+!.env.example
 .venv/
 env/
 venv/
@@ -7,6 +9,27 @@ ENV/
 env.bak/
 venv.bak/
 .venvwindows/
+*.token
+*.cookie
+cookies.txt
+credentials.json
+*jsessionid*
+*.pem
+*.key
+
+# Raw and large scientific data
+data/raw/
+**/data/raw/
+*.cdf
+*.part
+*.nc
+*.h5
+
+# Model artifacts and generated outputs
+*.joblib
+*.pkl
+output/scored_data.csv
+**/output/scored_data.csv
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -23,10 +46,16 @@ htmlcov/
 .idea/
 *.swp
 *.swo
+node_modules/
+.next/
+dist/
+.env.local
+.env.*.local
 
 # OS generated files
 .DS_Store
 .DS_Store?
+desktop.ini
 ._*
 .Spotlight-V100
 .Trashes
